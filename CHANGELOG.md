@@ -6,8 +6,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [0.1.3] — 2026-12-19
 
 ### Changed
-- **Consolidated repository**: `SyntaxSouq/tracezero-v0.1.1` and
-  `SyntaxSouq/tracezero-v0.1.2` are merged into `SyntaxSouq/tracezero`. Releases
+- **Consolidated repository**: `SyntaxSouq/TraceZero-v0.1.1` and
+  `SyntaxSouq/TraceZero-v0.1.2` are merged into `SyntaxSouq/TraceZero`. Releases
   are now tracked as the `v0.1.1` / `v0.1.2` / `v0.1.3` git tags and GitHub
   Releases instead of separate repositories.
 - Project URLs, README badges, CONTRIBUTING, SECURITY and the HTML report

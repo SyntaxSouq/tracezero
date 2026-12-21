@@ -54,10 +54,10 @@ dev     = [
 ]
 
 [project.urls]
-Homepage   = "https://github.com/SyntaxSouq/tracezero"
-Source     = "https://github.com/SyntaxSouq/tracezero"
-Issues     = "https://github.com/SyntaxSouq/tracezero/issues"
-Changelog  = "https://github.com/SyntaxSouq/tracezero/releases"
+Homepage   = "https://github.com/SyntaxSouq/TraceZero"
+Source     = "https://github.com/SyntaxSouq/TraceZero"
+Issues     = "https://github.com/SyntaxSouq/TraceZero/issues"
+Changelog  = "https://github.com/SyntaxSouq/TraceZero/releases"
 
 [project.scripts]
 tracezero = "tracezero.cli:app"

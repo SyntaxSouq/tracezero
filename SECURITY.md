@@ -24,7 +24,7 @@ Out of scope:
 ## Reporting
 
 Send reports to **security@tracezero.app** (or open a
-[private security advisory](https://github.com/SyntaxSouq/tracezero/security/advisories/new)
+[private security advisory](https://github.com/SyntaxSouq/TraceZero/security/advisories/new)
 if you cannot reach email).
 
 Please include:

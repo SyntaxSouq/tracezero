@@ -13,8 +13,8 @@
 <p align="center">
   <a href="LICENSE"><img alt="License" src="https://img.shields.io/badge/license-Apache%202.0-blue.svg"></a>
   <a href="https://pypi.org/project/tracezero-cli/"><img alt="PyPI" src="https://img.shields.io/pypi/v/tracezero-cli.svg"></a>
-  <a href="https://github.com/SyntaxSouq/tracezero/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/SyntaxSouq/tracezero/ci.yml?branch=main"></a>
-  <a href="https://github.com/SyntaxSouq/tracezero/releases"><img alt="Release" src="https://img.shields.io/github/v/release/SyntaxSouq/tracezero"></a>
+  <a href="https://github.com/SyntaxSouq/TraceZero/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/SyntaxSouq/TraceZero/ci.yml?branch=main"></a>
+  <a href="https://github.com/SyntaxSouq/TraceZero/releases"><img alt="Release" src="https://img.shields.io/github/v/release/SyntaxSouq/TraceZero"></a>
   <a href="https://pypi.org/project/tracezero-cli/"><img alt="Python" src="https://img.shields.io/pypi/pyversions/tracezero-cli.svg"></a>
   <a href="#contributing"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"></a>
 </p>
@@ -26,7 +26,7 @@
 ---
 
 > **One repository, every release.** `tracezero-v0.1.1` and `tracezero-v0.1.2`
-> now live here as git tags and [GitHub Releases](https://github.com/SyntaxSouq/tracezero/releases).
+> now live here as git tags and [GitHub Releases](https://github.com/SyntaxSouq/TraceZero/releases).
 > See [Releases](#releases) below.
 
 You rotated your Tor exit. Great. But your **JA3 fingerprint didn't change**,
@@ -246,17 +246,17 @@ TraceZero is the **Verify** layer of a small defensive privacy stack —
 | Stage | Project | Role |
 |-------|---------|------|
 | Rotate | [ShadowShift](https://github.com/SyntaxSouq/ShadowShift) | Tor circuit rotation for testing your own setup |
-| Automate | [gnome-extensions](https://github.com/SyntaxSouq/gnome-extensions) · [CommitPrint Action](https://github.com/SyntaxSouq/commitprint) | Desktop scans and CI audits |
-| **Verify** | **TraceZero** *(this repo)* · [CommitPrint](https://github.com/SyntaxSouq/commitprint) · [Unvoice](https://github.com/SyntaxSouq/unvoice) | Network, git-metadata and writing-style linkability |
+| Automate | [gnome-extensions](https://github.com/SyntaxSouq/Gnome-Extensions) · [CommitPrint Action](https://github.com/SyntaxSouq/CommitPrint) | Desktop scans and CI audits |
+| **Verify** | **TraceZero** *(this repo)* · [CommitPrint](https://github.com/SyntaxSouq/CommitPrint) · [Unvoice](https://github.com/SyntaxSouq/Unvoice) | Network, git-metadata and writing-style linkability |
 | Prevent | ClipSentry · TunnelGuard | *Roadmap* |
 
 ## Releases
 
 | Version | Highlights | Tag |
 |---------|-----------|-----|
-| **v0.1.3** *(latest)* | Consolidated repository, rotation fallback and accurate JSON version | [v0.1.3](https://github.com/SyntaxSouq/tracezero/releases/tag/v0.1.3) |
-| v0.1.2 | Windows DNS resolver support, Linux/macOS/Windows CI | [v0.1.2](https://github.com/SyntaxSouq/tracezero/releases/tag/v0.1.2) |
-| v0.1.1 | Resilient DNS-leak probe, HTML/PDF reporters, SOCKS support | [v0.1.1](https://github.com/SyntaxSouq/tracezero/releases/tag/v0.1.1) |
+| **v0.1.3** *(latest)* | Consolidated repository, rotation fallback and accurate JSON version | [v0.1.3](https://github.com/SyntaxSouq/TraceZero/releases/tag/v0.1.3) |
+| v0.1.2 | Windows DNS resolver support, Linux/macOS/Windows CI | [v0.1.2](https://github.com/SyntaxSouq/TraceZero/releases/tag/v0.1.2) |
+| v0.1.1 | Resilient DNS-leak probe, HTML/PDF reporters, SOCKS support | [v0.1.1](https://github.com/SyntaxSouq/TraceZero/releases/tag/v0.1.1) |
 
 Pin a specific version with `pipx install tracezero-cli==0.1.2`. Full notes:
 [CHANGELOG.md](CHANGELOG.md).
@@ -264,7 +264,7 @@ Pin a specific version with `pipx install tracezero-cli==0.1.2`. Full notes:
 ## Roadmap
 
 **v0.1.3** *(current, alpha)* — repository consolidation (`tracezero-v0.1.1`
-and `tracezero-v0.1.2` merged into `SyntaxSouq/tracezero`); `--rotate` falls
+and `tracezero-v0.1.2` merged into `SyntaxSouq/TraceZero`); `--rotate` falls
 back to `stem` when the ShadowShift CLI fails.
 
 **v0.1.2** — Windows support: DNS resolver enumeration via
@@ -310,4 +310,4 @@ Apache-2.0. See [LICENSE](LICENSE).
 If TraceZero helped you catch a leak, a star is the fastest way to say so
 and help the next operator find it too.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=SyntaxSouq/tracezero&type=Date)](https://star-history.com/#SyntaxSouq/tracezero&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=SyntaxSouq/TraceZero&type=Date)](https://star-history.com/#SyntaxSouq/TraceZero&Date)

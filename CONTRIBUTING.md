@@ -15,7 +15,7 @@ issue reports, and probe contributions are all welcome.
 ## Dev environment
 
 ```bash
-git clone https://github.com/SyntaxSouq/tracezero
+git clone https://github.com/SyntaxSouq/TraceZero
 cd tracezero
 python -m venv .venv
 source .venv/bin/activate
