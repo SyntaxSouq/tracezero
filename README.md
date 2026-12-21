@@ -103,12 +103,47 @@ correlation or that a high score proves real-world identification.
 
 ## Install
 
-Python 3.11+ required.
+Python 3.11+ on Linux, macOS or Windows.
 
-```bash
-pipx install tracezero-cli          # recommended
-# or: pip install --user tracezero-cli
-# or: pip install "tracezero-cli[browser,pdf]"   # with Playwright + PDF reporter
+> **Correct package name — read this first.** The PyPI package is **`tracezero-cli`**,
+> not `tracezero`. Running `pip install tracezero` downloads a *different, unrelated*
+> project. The command this installs is still called `tracezero`.
+
+### Step 1 — Install `pipx` (once)
+
+`pipx` puts the tool on your PATH in its own clean environment. Debian/Ubuntu:
+
+```sh
+sudo apt update && sudo apt install -y pipx git
+pipx ensurepath          # then close and reopen the terminal once
+```
+
+macOS (with Homebrew): `brew install pipx && pipx ensurepath`.
+Windows (PowerShell): `py -m pip install --user pipx && py -m pipx ensurepath`.
+
+### Step 2 — Install TraceZero (one command)
+
+```sh
+pipx install tracezero-cli
+```
+
+Optional browser probes and PDF reports:
+
+```sh
+pipx install "tracezero-cli[browser,pdf]"
+pipx runpip tracezero-cli playwright install chromium   # browsers for canvas/WebGL probes
+```
+
+PDF output uses WeasyPrint, which needs system Pango/GTK libraries (Debian/Ubuntu:
+`sudo apt install -y libpango-1.0-0 libpangocairo-1.0-0 libgtk-3-0`). JSON and HTML
+reports need nothing extra.
+
+### Step 3 — Check it works
+
+```sh
+tracezero --version
+tracezero doctor         # reports which probes your machine can run
+tracezero scan           # first self-audit
 ```
 
 Arch / Debian packages and a Homebrew tap are planned for v0.2.
